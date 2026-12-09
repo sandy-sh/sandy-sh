@@ -1,0 +1,84 @@
+/* ==========================================================================
+   DESIGN TOKENS — Digital Craft / Technical Editorial
+   Deep charcoal foundation, warm off-white ink, restrained electric orange.
+   ========================================================================== */
+
+:root {
+  /* Surface palette */
+  --bg-canvas: #0c0d0f;
+  --bg-surface: #121418;
+  --bg-elevated: #181b20;
+  --bg-subtle: #1e2228;
+  --bg-inset: #090a0c;
+
+  /* Ink palette */
+  --ink-primary: #ece9e1;
+  --ink-secondary: #b4b0a6;
+  --ink-muted: #7f7c74;
+  --ink-faint: #57544e;
+
+  /* Accent: Muted electric orange */
+  --accent: #e26d3a;
+  --accent-hover: #ee7d4b;
+  --accent-dim: rgba(226, 109, 58, 0.14);
+  --accent-border: rgba(226, 109, 58, 0.42);
+
+  /* Semantic / status tones (restrained) */
+  --status-live: #7eb88a;
+  --status-live-dim: rgba(126, 184, 138, 0.12);
+  --status-wip: #d6a456;
+  --status-wip-dim: rgba(214, 164, 86, 0.12);
+  --status-draft: #8b94a3;
+  --status-draft-dim: rgba(139, 148, 163, 0.12);
+  --status-danger: #d96b6b;
+  --status-danger-dim: rgba(217, 107, 107, 0.12);
+
+  /* Hairlines & borders */
+  --border-subtle: rgba(236, 233, 225, 0.09);
+  --border-medium: rgba(236, 233, 225, 0.17);
+  --border-strong: rgba(236, 233, 225, 0.28);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  /* Type scale */
+  --text-xs: 0.75rem;      /* 12px */
+  --text-sm: 0.875rem;     /* 14px */
+  --text-base: 1rem;       /* 16px */
+  --text-md: 1.125rem;     /* 18px */
+  --text-lg: 1.375rem;     /* 22px */
+  --text-xl: 1.75rem;      /* 28px */
+  --text-2xl: 2.375rem;    /* 38px */
+  --text-3xl: clamp(2.15rem, 4.4vw, 3.5rem);
+
+  /* Layout & spacing */
+  --container-max: 1220px;
+  --reading-max: 68ch;
+  --header-height: 68px;
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 140ms;
+  --duration-base: 220ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-fast: 0ms;
+    --duration-base: 0ms;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
